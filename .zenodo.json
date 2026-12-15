@@ -1,0 +1,35 @@
+{
+  "title": "Ortografía Fonética",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Armotus"
+    }
+  ],
+  "description": "<p>Una ortografía fonética basada en fonemas para la lengua española, con reglas en dos versiones (v1 y v2) para transcripción y simplificación de texto.</p>\n<p>Live demo: <a href='https://armotus.github.io/ortografia-fonetica/'>https://armotus.github.io/ortografia-fonetica/</a></p>",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "spa",
+  "keywords": [
+    "ortografia",
+    "fonetica",
+    "fonetico",
+    "fonema",
+    "fonemica",
+    "fonemico",
+    "fonologia",
+    "fonologica",
+    "fonologico",
+    "alofono",
+    "alfabeto",
+    "escritura",
+    "linguistica",
+    "transcripcion",
+    "espanol",
+    "espanola",
+    "idioma",
+    "lengua",
+    "javascript",
+    "html5"
+  ]
+}
